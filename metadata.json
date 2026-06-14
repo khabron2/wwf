@@ -1,0 +1,6 @@
+{
+  "name": "WWF Network España",
+  "description": "Una plataforma interactiva inspirada en WWF Network para revivir la época dorada de RAW is WAR y SmackDown de los años 2001 a 2005. Adaptada a televisión, organizada por meses y años, con buscador integrado y sistema de progreso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
